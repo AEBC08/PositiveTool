@@ -344,6 +344,10 @@ main() {
       out=$(su -c 'load_policy /sys/fs/selinux/policy' 2>/dev/null)
       echo '   ' "$out"
 
+      echo '[*] Clean su file...'
+      out=$(su -c 'rm -rf /system/xbin/su')
+      echo '   ' "$out"
+
       svc power stayon false
       ;;
     *)
