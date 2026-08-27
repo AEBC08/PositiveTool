@@ -125,7 +125,7 @@ sh /sdcard/TempRoot/PositiveTool.sh
 **中文**
 
 1. **运行方式**：只需通过 Shizuku 获取 adb(shell) 权限，执行 `sh PositiveTool.sh` 即可一步完成：临时 root → 激活 Kernelsu → 修复网络问题。
-2. **网络修复补充**：执行脚本内的 `load_policy` 后，建议**关闭所有网络并开关一次飞行模式**，网络才完全恢复。
+2. **网络修复补充**：执行脚本内的 `load_policy` 后，如果还是无法正常上网，建议**关闭所有网络并开关一次飞行模式**，网络才完全恢复。
 3. **重启后再激活**：设备重启导致 root 失效后，重新运行脚本；然后需在 **Kernelsu 管理器里软重启一次**，才能激活此前已添加的所有模块（如 LSPosed）。
 
 **English**
