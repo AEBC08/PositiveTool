@@ -341,7 +341,7 @@ main() {
       echo '   ' "$out"
 
       echo '[*] SELinux policy yuklenerek network sorunu duzeltiliyor...'
-      out=$(su -c 'load_policy /sys/fs/selinux/policy' 2>/dev/null)
+      out=$(su -c 'setenforce 0 && load_policy /sys/fs/selinux/policy && setenforce 1' 2>/dev/null)
       echo '   ' "$out"
 
       echo '[*] Clean su file...'
